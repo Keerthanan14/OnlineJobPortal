@@ -1,0 +1,101 @@
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            margin-left: 150px;
+            margin-top: 150px;
+            color: #333;
+            overflow-x: hidden;
+        }
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+            margin-top: 20px;
+            color: #000;
+        }
+        .search-container {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .search-bar {
+            display: inline-flex;
+            align-items: center;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .search-bar input {
+            padding: 10px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+        }
+        .search-icon {
+            padding: 10px;
+            background-color: #000;
+            color: white;
+            cursor: pointer;
+        }
+        .company-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* Ensures 3 cards in one row */
+            gap: 20px;
+            width: 75%;
+            margin: 0 auto;
+        }
+        .company-card {
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .company-card:hover {
+            transform: translateY(-5px);
+        }
+        .company-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .company-img {
+            width: 50px; /* Adjust as needed */
+            height: 50px; /* Adjust as needed */
+            margin-bottom: 10px; /* Space between image and name */
+        }
+        .btn-view {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #000;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+            transition: background-color 0.3s ease;
+        }
+        .btn-view:hover {
+            background-color:darkslategray;
+        }
+        .btn-view:active {
+            background-color: #1e7e34;
+        }
+        .no-companies {
+            text-align: center;
+            font-size: 18px;
+            margin-top: 20px;
+        }
+        /* Media query for responsiveness */
+        @media (max-width: 900px) {
+            .company-grid {
+                grid-template-columns: repeat(2, 1fr); /* 2 cards per row on smaller screens */
+            }
+        }
+        @media (max-width: 600px) {
+            .company-grid {
+                grid-template-columns: 1fr; /* 1 card per row on small screens */
+            }
+        }
+    

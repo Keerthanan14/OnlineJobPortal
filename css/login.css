@@ -1,0 +1,211 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f4f8;
+    /* padding: 20px; */
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Modal Background */
+.modal {
+    /* display: none;  */
+    /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0, 0, 0, 0.7); /* Dark background with opacity */
+}
+
+/* Modal Content */
+.modal-content {
+    background-color: #fff;
+    margin: 10% auto; /* Centered with some top margin */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 90%; /* Full width on small screens */
+    max-width: 500px; /* Max width for the modal */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+}
+
+/* Close Icon */
+.closeIcon {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.closeIcon:hover,
+.closeIcon:focus {
+    color: #d9534f; /* Red color on hover */
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Form Titles */
+h2 {
+    color: #007BFF; /* Primary color */
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Horizontal Rule */
+hr {
+    border: none; /* Remove default border */
+    height: 3px; /* Set height of the line */
+    background-color: #007BFF; /* Primary color */
+    margin: 20px 0; /* Add margin for spacing */
+}
+
+/* Input Field Styles */
+.input-field {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.input-field input,
+.input-field select,
+.input-field textarea {
+    width: 100%;
+    padding: 12px 20px; /* More padding for inputs */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #f9f9f9; 
+    /* Light background */
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+}
+
+.input-field textarea {
+    height: 100px;
+}
+
+/* Focus State */
+.input-field input:focus,
+.input-field select:focus,
+.input-field textarea:focus {
+    border-color: #007BFF;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+  
+}
+
+/* Label Styles */
+.input-field label {
+    position: absolute;
+    left: 20px;
+    top: 12px;
+    font-size: 14px;
+    color: #666;
+    pointer-events: none;
+    transition: 0.2s;
+    /* background-color: white; */
+    padding: 0 5px;
+}
+
+/* Floating Labels */
+
+.input-field input:focus + label,
+.input-field input:valid + label,
+.input-field textarea:not(:placeholder-shown) + label,
+.input-field textarea:focus + label ,
+.input-field textarea:valid + label ,
+.input-field select:valid + label,
+.input-field select:focus + label{
+    top: -10px;
+    left: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #007BFF;
+    background-color: #f0f4f8;
+}
+
+/* .input-field input.value:not(:placeholder-shown) + label,
+        .field input:focus + label,
+        .field textarea:not(:placeholder-shown) + label,
+        .field textarea:focus + label {
+            top: -10px;
+            left: 40px;
+            font-size: 12px;
+            font-weight: bold;
+            color: #007BFF;
+        } */
+
+/* Gender Group Styles */
+.gender-group {
+    margin: 15px 0;
+}
+
+.gender-group p {
+    margin: 0;
+    font-weight: bold;
+}
+
+.gender-group label {
+    margin-right: 15px;
+}
+
+/* Button Styles */
+button {
+    background-color: #007BFF;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    margin-left: 10px; /* Space between buttons */
+}
+
+button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: translateY(-2px); /* Lift effect */
+}
+
+button:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Error Messages */
+.error {
+    color: red;
+    font-size: 12px;
+    display: none; /* Hidden by default */
+}
+
+/* Register and Login Text */
+.register {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.register .create {
+    color: #007bff;
+    cursor: pointer;
+}
+
+/* Next Button Container */
+.next-button-container {
+    margin-top: 15px; /* Adjusted margin for spacing */
+}
+
+/* Hidden Class */
+.hidden {
+    display: none;
+}
+.login-btn{
+    margin-left: 38%;
+}

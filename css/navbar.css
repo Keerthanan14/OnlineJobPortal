@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap");
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body {
+  /* background-color:whitesmoke; */
+  background-color: #f4f7f6;
+  /* background-color:#d0d0d0; */
+  width: 100%;
+  
+}
+
+#navbar {
+  top: 0;
+  left: 0;
+  /* overflow: hidden; */
+  background-color: #000;
+  display: flex;
+  justify-content: space-between;
+  gap:10px;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  z-index: 999;
+}
+#navbar  .menu{
+    list-style-type:none ;
+    display: flex;
+    /* align-items: center; */
+    justify-content:space-between;
+}
+
+.menu a {
+  color:white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  margin-left:60px;
+  text-wrap: nowrap;
+}
+
+.menu a:hover{
+  /* background-color: blue; */
+  color: yellow;
+}
+
+
+.menu a.active {
+  color: red;
+}
+
+.menu a.active:hover {
+  /* background-color:blue; */
+  color: yellow;
+}
+
+#logo{
+  width: 100px;
+  padding: 10px;
+}
+
+#bar{
+    color: #ffff;
+    display: none;
+    padding-right: 20px;
+    width: 50px;
+}
+
+
+@media(max-width:725px){
+  #navbar{
+    justify-content: space-between;
+  }
+  .menu{
+    /* display: block; */
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    /* justify-items: center; */
+    width: 300px;
+    height: auto;
+    background-color: #1b1a1a;
+    position: absolute;
+    top:90px;
+    right:-100%;
+    /* padding: 30px; */
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 13px;
+    /* margin: 10px; */
+    opacity: 0;
+    transition: all 0.4s ease;
+  }
+  .menu.sidemenu{
+    right:10px;
+    opacity: 10;
+  }
+  #bar{
+    display: block;
+    font-size: 50px;
+    cursor: pointer;
+  }
+  .menu  a{
+    color: #ffff;
+    margin-bottom: 10px;
+    margin-left:0px;
+  }
+
+  .menu {
+    padding: 15px;
+  }
+ } 

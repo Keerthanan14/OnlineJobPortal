@@ -1,0 +1,114 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap");
+/*footer*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: "Poppins", sans-serif; */
+}
+
+body {
+  position: relative;
+}
+.obj-width {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer{
+  width: 100%;
+  /* height: 48vh; */
+  /* background-color: #1f4a40; */
+  background-color: #000;
+  color: #ffffff;
+  padding: 4rem 0;
+}
+.top{
+  display: flex;
+  align-items: center;
+  text-align: start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.top .logo{
+  width: 250px;
+  margin-bottom: 1rem;
+  
+
+}
+.top i{
+  color: #ffffff;
+  font-size: 2rem;
+  margin-left: 0.5rem;
+}
+.bottom{
+  padding-top: 2rem;
+  text-align: start;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+}
+.bottom div{
+  display: flex;
+  flex-direction: column;
+
+}
+.bottom a{
+  color: #ffffff;
+  text-decoration: none;
+  /* margin-bottom: 1rem; */
+  line-height: 35px;
+  font-size: 1.1rem;
+}
+/*Jobs*/
+.jobs form{
+  margin-top: 3rem;
+  width: 100%;
+  border: 1px solid #51a995;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.jobs form i{
+  padding-left: 1rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+.jobs form input{
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 1rem 0.5rem;
+  font-size: 1.1rem;
+}
+@media(max-width:1200px){
+  .obj-width {
+    width: 95%;
+  }
+}
+
+@media(max-width:699px){
+ 
+/*footer*/
+.footer{
+  width: 100%;
+  /* height: 48vh; */
+  /* background-color: #1f4a40; */
+  color: #ffffff;
+  padding: 4rem 0;
+}
+
+.top i{
+  margin:1rem 1rem 0 0;
+}
+
+.bottom div{
+  width: 50%;
+  margin-bottom: 50px;
+}
+
+}
+
+

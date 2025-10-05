@@ -1,0 +1,80 @@
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f7f7f7;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .profile-form {
+        max-width: 800px;
+        margin: 50px auto;
+        padding: 30px;
+        border: 1px solid #ddd;
+        background-color: #fff;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+    .profile-form label {
+        display: inline-block;
+        width: 150px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: #555;
+    }
+
+    .profile-form input[type="text"], 
+    .profile-form input[type="email"], 
+    .profile-form input[type="date"], 
+    .profile-form input[type="password"] {
+        width: calc(100% - 160px);
+        padding: 12px;
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 16px;
+        transition: border-color 0.3s;
+    }
+
+    .profile-form input[type="text"]:focus, 
+    .profile-form input[type="email"]:focus, 
+    .profile-form input[type="date"]:focus, 
+    .profile-form input[type="password"]:focus {
+        border-color: #007bff;
+        outline: none;
+    }
+
+    .profile-form button {
+        padding: 12px 20px;
+        background-color: #007bff;
+        color: white;
+        text-decoration: none;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 10px 5px;
+        font-size: 16px;
+        transition: background-color 0.3s;
+    }
+
+    .profile-form button:hover {
+        background-color: #0056b3;
+    }
+
+    /* Flexbox style for password label and input */
+    .password-field {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    #update-btn, #cancel-btn, #password-label {
+        display: none; /* Hidden by default */
+    }

@@ -1,0 +1,83 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #f0f4f8, #e2e9f2); 
+    /* Background gradient */
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+    color: #333;
+}
+h2 {
+    text-align: center;
+    color: #2c3e50; /* Darker text color */
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    animation: fadeIn 1s ease-in-out;
+}
+.job-details {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: slideIn 0.5s ease-in-out;
+}
+.job-details:hover {
+    transform: translateY(-10px); /* Lift effect */
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2); /* Stronger shadow */
+}
+.job-details p {
+    margin: 15px 0;
+    font-size: 18px;
+    color: #555;
+    position: relative;
+    padding-left: 25px; /* More space for the bullet */
+}
+.job-details p::before {
+    content: '';
+    position: absolute;
+    left: 10px; /* Position of bullet */
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #4CAF50; /* Green dot */
+}
+.job-details strong {
+    color: #2980b9; /* Blue for strong text */
+    font-weight: 700;
+}
+.btn {
+    padding: 10px 20px;
+    background-color: #3498db; /* Blue */
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 18px;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.btn:hover {
+    background-color: #2980b9; /* Darker blue on hover */
+    transform: scale(1.05); /* Scale effect on hover */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes slideIn {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}

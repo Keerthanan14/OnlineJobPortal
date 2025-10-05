@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin-top:80px;
+    font-family: Arial, sans-serif;
+    /* background-color: #f4f4f4;
+    transition: margin-left 0.3s; */
+}
+
+.sidebar {
+    margin-top:85px;
+    width:300px;
+    background-color:  #f1f4f8;
+    /* background-color: #1e1e1e; */
+    /* Dark sidebar background */
+    /* background-color: #2b2b2b; */
+    border-right: 1px solid #ddd;
+    box-shadow: #000;
+    padding: 20px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: transform 0.3s ease;
+}
+
+.sidebar.hidden {
+    transform: translateX(-100%);
+}
+.user-info {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ffcc00;
+    padding-bottom: 20px;
+    text-align: center;
+}
+.user-info a{
+   text-decoration: none;
+   color: #000;
+   font-weight: bold;
+}
+.user-info a:hover{
+   color:blue;
+}
+.user-info #name {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.user-info p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.user-info img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.sidebar .navigation h3 {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.sidebar .navigation {
+    list-style: none;
+    padding-left: 10px;
+    margin-top: 10px;
+}
+
+.sidebar .navigation  {
+    margin: 10px 0;
+}
+
+.sidebar .navigation  a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1rem;
+}
+
+.sidebar .navigation ul li a:hover {
+    color: #f8cc1d;
+}
+
+.sidebar .navigation ul li .submenu {
+    margin-left: 15px;
+    display: none;
+}
+
+.sidebar .navigation ul li.active .submenu {
+    display: block;
+}
+
+/* Menu Icon Button */
+#menu-btn {
+    position: fixed;
+    top: 0px;
+    left: 299px;
+    border: none;
+    cursor: pointer;
+    font-size: 4rem;
+    font-weight: bolder;
+    color: #ffcc00;
+    background-color: white;
+    line-height: 0;
+    transition: left 0.3s ease, background-color 0.3s ease;
+    border-radius: 0 10px 10px 0;
+    z-index: 1000;
+}
+
+/* Hover effect for menu button with icon movement */
+#menu-btn:hover i {
+    transform: translateX(5px); /* Move icon slightly to the right */
+    transition: transform 0.3s ease;
+    color: #000;
+}
+
+/* Hover effect for menu button background */
+#menu-btn:hover {
+    background-color: #f4f4f4;
+}
+
+#menu-btn i {
+    font-size: 2.5rem;
+    transition: transform 0.3s ease;
+}
+
+.sidebar.hidden ~ #menu-btn {
+    left: 100px;
+    top:200px;
+}
+
+/* Content shift when sidebar is hidden */
+.content {
+    margin-left: 300px;
+    transition: margin-left 0.3s;
+}
+
+.sidebar.hidden ~ .content {
+    margin-left: 40px;
+}
+/* .page-section {
+    display: none;
+} */
+/* .page-section.active {
+    display: block;
+} */
+.dashmenu a.active {
+    color: red;
+  }
+.dashmenu{
+display: flex;
+flex-direction: column;
+margin-top: 10px;
+}
+.dashmenu a{
+    margin-bottom: 5px;
+    margin-left: 25px;
+    font-weight: bold;
+
+}
+.dashmenu a:hover{
+    color: blue;
+}
+.navigation  a i {
+    margin-right: 10px;
+}
+.navigation  h3 i {
+    margin-right: 10px;
+}
+.sidebar .navigation  li   {
+    margin-left: 25px;
+    font-weight: bold;
+}
+.sidebar .navigation #heading h3{
+    color: red;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .sidebar {
+        /* width: 100%; */
+        /* height: auto; */
+        position: fixed;
+        top: 0;
+        transform: translateX(-100%);
+        z-index: 1000;
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+
+    .content {
+        margin-left: 0;
+    }
+}
+
+/* Additional Styles for Mobile */
+@media screen and (max-width: 480px) {
+
+    .sidebar .user-info h3 {
+        font-size: 1rem;
+    }
+
+    .sidebar .user-info p {
+        font-size: 0.8rem;
+    }
+
+    .sidebar .navigation h3 {
+        font-size: 1rem;
+    }
+
+    .sidebar .navigation ul li a {
+        font-size: 0.8rem;
+    }
+}
+
+/* Applying animation to sidebar */
+.sidebar.hidden {
+    animation: slideOut 0.3s forwards;
+}
+
+.sidebar:not(.hidden) {
+    animation: slideIn 0.3s forwards;
+}
